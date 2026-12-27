@@ -1,0 +1,151 @@
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #141238;
+  color: #ffe9b8;
+  font-family: Georgia, serif;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+#w {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+}
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+#ov {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  background: #140c2ee8;
+  text-align: center;
+  padding: 16px;
+}
+#ov[hidden] {
+  display: none;
+}
+#shopbtn {
+  position: absolute;
+  bottom: 24px;
+  left: 25%;
+  width: 50%;
+  font-size: 20px;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: #6b2634;
+  border: 2px solid #e8a33d;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin: 5px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+}
+#hud {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  right: 12px;
+  text-align: center;
+  pointer-events: none;
+  font-size: 18px;
+  text-shadow: 0 1px 4px #000;
+  white-space: pre-line;
+}
+#ov.end {
+  background: radial-gradient(circle at 50% 30%, #5b2a6e, #160d33 75%);
+}
+.card {
+  max-width: 340px;
+  margin: 4vh auto 14px;
+  background: #fff1d0;
+  color: #3a1420;
+  border: 5px solid #e8a33d;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 0 #0006;
+}
+.card h2 {
+  margin: 0;
+  padding: 14px;
+  background: #b8323f;
+  color: #fff;
+}
+.card p {
+  margin: 8px;
+}
+.big {
+  font-size: 56px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 18px;
+  padding: 8px 12px;
+  background: #f3d99a;
+  border-radius: 10px;
+}
+.act {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  margin: 12px auto;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 5px 0 #0007;
+}
+#again {
+  background: #2f9e5b;
+}
+#store {
+  background: #d9771e;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 440px;
+  margin: 8px auto;
+  padding: 10px 14px;
+  text-align: left;
+  line-height: 1.5;
+  background: #3a1c3a;
+  border: 2px solid #9c5a3c;
+  border-radius: 12px;
+}
+.item .up {
+  flex: 0 0 120px;
+  background: #2f9e5b;
+}
+.new {
+  color: #7dffb0;
+  font-weight: bold;
+}
+.shop~button {
+  display: block;
+  margin: 14px auto;
+  min-width: 200px;
+}
